@@ -18,7 +18,7 @@ import net.runelite.api.Item;
 import net.runelite.api.ItemContainer;
 import net.runelite.api.events.ItemContainerChanged;
 import net.runelite.api.widgets.Widget;
-import net.runelite.api.widgets.WidgetInfo;
+import net.runelite.api.widgets.ComponentID;
 import net.runelite.client.config.ConfigManager;
 import javax.inject.Inject;
 import net.runelite.api.Client;
@@ -379,7 +379,7 @@ public class WildernessGwdTrackerPlugin extends Plugin
         updateLocation();
         refreshTiers();
         refreshInventory();
-        Widget bank = client.getWidget(WidgetInfo.BANK_ITEM_CONTAINER);
+        Widget bank = client.getWidget(ComponentID.BANK_ITEM_CONTAINER);
         if (bank != null && !bank.isHidden())
         {
             updateBank(client.getItemContainer(BANK_CONTAINER));
