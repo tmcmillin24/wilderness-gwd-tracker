@@ -1,11 +1,11 @@
-package com.example;
+package com.wildernessgwdtracker;
 
 import net.runelite.client.config.Config;
 import net.runelite.client.config.ConfigGroup;
 import net.runelite.client.config.ConfigItem;
 
 @ConfigGroup("wildgwdtracker")
-public interface ExampleConfig extends Config
+public interface WildernessGwdTrackerConfig extends Config
 {
     @ConfigItem(keyName = "showTiers", name = "Sidebar: diary and CA tiers", description = "Show achievement tiers and expected key rate", position = 0)
     default boolean showTiers() { return true; }

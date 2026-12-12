@@ -1,4 +1,4 @@
-package com.example;
+package com.wildernessgwdtracker;
 
 import java.awt.BorderLayout;
 import java.awt.Color;

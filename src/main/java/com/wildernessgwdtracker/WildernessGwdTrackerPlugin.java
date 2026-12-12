@@ -1,4 +1,4 @@
-package com.example;
+package com.wildernessgwdtracker;
 
 import java.awt.Color;
 import java.awt.BasicStroke;
@@ -45,7 +45,7 @@ import net.runelite.client.ui.overlay.components.TitleComponent;
     description = "Track kills and ecumenical key drops in Wilderness GWD",
     tags = {"wilderness", "gwd", "ecumenical", "keys", "kills"}
 )
-public class ExamplePlugin extends Plugin
+public class WildernessGwdTrackerPlugin extends Plugin
 {
     private static final int DUNGEON_REGION = 12190;
     private static final int ENTRANCE_WALL = 26768;
@@ -59,7 +59,7 @@ public class ExamplePlugin extends Plugin
     private NavigationButton navigationButton;
     @Inject private OverlayManager overlayManager;
     @Inject private ConfigManager configManager;
-    @Inject private ExampleConfig config;
+    @Inject private WildernessGwdTrackerConfig config;
 
     private static final String GROUP = "wildgwdtracker";
     private static final int BANK_CONTAINER = 95;
@@ -87,9 +87,9 @@ public class ExamplePlugin extends Plugin
     private double expectedKeys;
 
     @Provides
-    ExampleConfig provideConfig(ConfigManager manager)
+    WildernessGwdTrackerConfig provideConfig(ConfigManager manager)
     {
-        return manager.getConfig(ExampleConfig.class);
+        return manager.getConfig(WildernessGwdTrackerConfig.class);
     }
 
     private void refreshAccount()
@@ -482,7 +482,7 @@ public class ExamplePlugin extends Plugin
     {
         private TrackerOverlay()
         {
-            super(ExamplePlugin.this);
+            super(WildernessGwdTrackerPlugin.this);
             setPosition(OverlayPosition.TOP_LEFT);
         }
 
